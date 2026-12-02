@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oasis — Support / الدعم</title>
+<meta name="description" content="Support and frequently asked questions for Oasis, a focus timer with trees, prayer times and app blocking.">
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --card: #fffdf8;
+    --ink: #1f2a22;
+    --muted: #6f7a6c;
+    --olive: #5f7a4e;
+    --gold: #b8893f;
+    --line: #e4dac7;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(184,137,63,.16), transparent 60%),
+      radial-gradient(900px 500px at 0% 100%, rgba(95,122,78,.14), transparent 60%),
+      var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 22px 80px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .08em; }
+  .mark { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #7d9a66, #4f6a41); display: grid; place-items: center; color: #fff; font-size: 17px; box-shadow: 0 8px 20px rgba(79,106,65,.25); }
+  .langnav { display: flex; gap: 8px; flex-wrap: wrap; }
+  .langnav a { text-decoration: none; color: var(--ink); background: rgba(255,255,255,.7); border: 1px solid var(--line); padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+  .hero { background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: 30px 28px; box-shadow: 0 18px 50px rgba(60,52,36,.08); margin-bottom: 22px; }
+  .eyebrow { color: var(--olive); font-weight: 700; letter-spacing: .14em; font-size: 12px; text-transform: uppercase; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 10px 0 8px; letter-spacing: -.02em; }
+  .meta { color: var(--muted); font-size: 14px; }
+  h2 { font-size: 22px; margin: 0 0 10px; }
+  h3 { font-size: 17px; margin: 22px 0 6px; }
+  p { margin: 10px 0; }
+  ul { margin: 8px 0 8px 20px; padding: 0; }
+  li { margin: 6px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px 26px; margin: 14px 0; box-shadow: 0 10px 30px rgba(60,52,36,.05); }
+  .contact { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; background: linear-gradient(135deg, rgba(95,122,78,.12), rgba(184,137,63,.10)); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; margin: 16px 0 4px; }
+  .contact a { font-weight: 700; color: var(--olive); text-decoration: none; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 650; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--olive); font-weight: 700; }
+  details[open] summary::after { content: "–"; }
+  details p { color: #48533f; margin: 10px 0 2px; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 700; color: var(--olive); background: rgba(95,122,78,.12); padding: 4px 10px; border-radius: 999px; }
+  .divider { height: 1px; background: var(--line); border: 0; margin: 44px 0; }
+  .ar { direction: rtl; text-align: right; }
+  .ar ul { margin: 8px 20px 8px 0; }
+  .ar summary::after { content: "+"; }
+  .ar details[open] summary::after { content: "–"; }
+  footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 34px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#121712; --card:#1c231c; --ink:#eef2e8; --muted:#a9b3a2; --line:#2d382c; }
+    body { background: radial-gradient(1200px 600px at 85% -10%, rgba(184,137,63,.10), transparent 60%), radial-gradient(900px 500px at 0% 100%, rgba(95,122,78,.12), transparent 60%), var(--bg); }
+    .langnav a { background: rgba(255,255,255,.06); }
+    details p { color: #c5cec0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand"><span class="mark">◈</span> OASIS</div>
+    <nav class="langnav">
+      <a href="#en">English</a>
+      <a href="#ar">العربية</a>
+      <a href="privacy-policy.html">Privacy</a>
+    </nav>
+  </div>
+
+  <section id="en">
+    <div class="hero">
+      <div class="eyebrow">Support</div>
+      <h1>We’re here to help.</h1>
+      <p class="meta">Oasis · Focus timer, trees, prayer times and app blocking. Typically replies within 2 business days.</p>
+      <div class="contact">
+        <div><strong>Email us</strong><br><span class="meta">Include your app version and iOS version.</span></div>
+        <a href="mailto:support@oasis-focus.app">support@oasis-focus.app</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Frequently asked questions</h2>
+
+      <details open>
+        <summary>How do focus sessions and trees work?</summary>
+        <p>Pick 10, 25, 45, 60, 90 minutes or a custom length, then start. Keep the session running; when it completes, a tree is planted in your oasis. If you end early, the seedling wilts. Finish a later session to revive it. A 10-second undo is available right after you end.</p>
+      </details>
+
+      <details>
+        <summary>Prayer times look a few minutes off.</summary>
+        <p>Prayer times are calculated on your device. In Prayer Settings, check your city, calculation method and Asr madhab. You can fine-tune each prayer from -120 to +120 minutes to match your local mosque. Oasis does not send your location to the developer.</p>
+      </details>
+
+      <details>
+        <summary>App blocking isn’t working.</summary>
+        <p>App blocking uses Apple Screen Time / Family Controls. Make sure Screen Time is enabled, allow Oasis access in Screen Time settings, and choose the apps to block in Oasis → Lock. Some system apps (Phone, Messages, Settings, Find My) cannot be blocked by third-party apps. Blocking cannot be tested in the iOS Simulator; use a real device.</p>
+      </details>
+
+      <details>
+        <summary>Study rooms show “This device” instead of iCloud.</summary>
+        <p>Sign in to iCloud in iOS Settings to join shared rooms and leaderboards. Without iCloud, Oasis runs social features locally so you can still create a room on this device. Rooms and leaderboards are optional and can be hidden at any time.</p>
+      </details>
+
+      <details>
+        <summary>How do I delete my data?</summary>
+        <p>Profile → Delete data removes sessions, trees, plans, seeds and settings from this device. To delete public study-room or leaderboard records, email us with your nickname and the month. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+      </details>
+
+      <details>
+        <summary>How do I restore my purchase?</summary>
+        <p>Oasis is a one-time paid download with no subscriptions. If you reinstalled the app, open Profile → Purchase → Restore purchase. Make sure you are signed in with the same Apple ID used to buy it.</p>
+      </details>
+
+      <details>
+        <summary>Does Oasis work offline?</summary>
+        <p>Yes. Focus sessions, trees, prayer times and the oasis work offline. iCloud sync, shared study rooms, leaderboards and live weather need a connection; when unavailable, Oasis falls back gracefully and keeps your local data.</p>
+      </details>
+
+      <details>
+        <summary>Which languages are supported?</summary>
+        <p>Arabic, English, French, Indonesian, Turkish, Urdu, Spanish, German, Malay and Russian. Arabic and Urdu are fully right-to-left, including sheets and full-screen pages. You can change the language in Profile at any time.</p>
+      </details>
+
+      <details>
+        <summary>Is Oasis affiliated with Apple?</summary>
+        <p>No. Oasis is an independent app. Apple, iCloud, Screen Time, WeatherKit and App Store are trademarks of Apple Inc. Prayer times are estimates; always verify with your local mosque.</p>
+      </details>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <section id="ar" class="ar" lang="ar">
+    <div class="hero">
+      <div class="eyebrow">الدعم</div>
+      <h1>نحن هنا لمساعدتك.</h1>
+      <p class="meta">واحة · مؤقت تركيز وأشجار وأوقات صلاة وقفل تطبيقات. نرد عادة خلال يومي عمل.</p>
+      <div class="contact">
+        <div><strong>راسلنا</strong><br><span class="meta">اذكر إصدار التطبيق وإصدار iOS.</span></div>
+        <a href="mailto:support@oasis-focus.app">support@oasis-focus.app</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>الأسئلة الشائعة</h2>
+
+      <details open>
+        <summary>كيف تعمل جلسات التركيز والأشجار؟</summary>
+        <p>اختر ١٠ أو ٢٥ أو ٤٥ أو ٦٠ أو ٩٠ دقيقة أو مدة مخصصة ثم ابدأ. أبقِ الجلسة قائمة؛ وعند اكتمالها تُزرع شجرة في واحتك. إذا أنهيت الجلسة مبكراً تذبل البادرة، وأكمل جلسة لاحقة لإحيائها. يمكنك التراجع خلال ١٠ ثوانٍ بعد الإنهاء.</p>
+      </details>
+
+      <details>
+        <summary>أوقات الصلاة تختلف بضع دقائق.</summary>
+        <p>تُحسب أوقات الصلاة على جهازك. تحقق من المدينة وطريقة الحساب ومذهب العصر في إعدادات الصلاة. يمكنك تعديل كل صلاة من -١٢٠ إلى +١٢٠ دقيقة لتطابق مسجدك المحلي. لا يرسل تطبيق واحة موقعك إلى المطور.</p>
+      </details>
+
+      <details>
+        <summary>قفل التطبيقات لا يعمل.</summary>
+        <p>يستخدم قفل التطبيقات وقت الشاشة / Family Controls من Apple. تأكد من تفعيل وقت الشاشة والسماح لتطبيق واحة، ثم اختر التطبيقات المراد قفلها من واحة ← القفل. لا يمكن لتطبيقات الطرف الثالث قفل تطبيقات النظام مثل الهاتف والرسائل والإعدادات و«أين». ولا يمكن اختبار القفل في المحاكي؛ استخدم جهازاً حقيقياً.</p>
+      </details>
+
+      <details>
+        <summary>تظهر غرف الدراسة «هذا الجهاز» بدلاً من iCloud.</summary>
+        <p>سجّل الدخول إلى iCloud في إعدادات iOS للانضمام إلى الغرف المشتركة ولوحات الصدارة. وبدون iCloud تعمل الميزات الاجتماعية محلياً، ويمكنك إنشاء غرفة على هذا الجهاز. الميزات الاجتماعية اختيارية ويمكن إخفاؤها في أي وقت.</p>
+      </details>
+
+      <details>
+        <summary>كيف أحذف بياناتي؟</summary>
+        <p>الملف الشخصي ← حذف البيانات يزيل الجلسات والأشجار والخطط والبذور والإعدادات من هذا الجهاز. ولحذف سجلات الغرف أو لوحات الصدارة العامة، راسلنا مع اسمك المستعار والشهر. راجع <a href="privacy-policy.html">سياسة الخصوصية</a> للتفاصيل.</p>
+      </details>
+
+      <details>
+        <summary>كيف أستعيد شرائي؟</summary>
+        <p>واحة تطبيق مدفوع لمرة واحدة بلا اشتراكات. إذا أعدت تثبيت التطبيق، افتح الملف الشخصي ← الشراء ← استعادة الشراء. تأكد من تسجيل الدخول بنفس Apple ID المستخدم في الشراء.</p>
+      </details>
+
+      <details>
+        <summary>هل يعمل تطبيق واحة دون إنترنت؟</summary>
+        <p>نعم. تعمل جلسات التركيز والأشجار وأوقات الصلاة والواحة دون إنترنت. تحتاج مزامنة iCloud وغرف الدراسة المشتركة ولوحات الصدارة والطقس المباشر إلى اتصال؛ وعند عدم توفره يتراجع التطبيق بهدوء ويحفظ بياناتك المحلية.</p>
+      </details>
+
+      <details>
+        <summary>ما اللغات المدعومة؟</summary>
+        <p>العربية والإنجليزية والفرنسية والإندونيسية والتركية والأردية والإسبانية والألمانية والملايوية والروسية. العربية والأردية تدعمان الاتجاه من اليمين إلى اليسار بالكامل، بما في ذلك النوافذ والصفحات الكاملة. يمكنك تغيير اللغة من الملف الشخصي في أي وقت.</p>
+      </details>
+
+      <details>
+        <summary>هل تطبيق واحة تابع لشركة Apple؟</summary>
+        <p>لا. واحة تطبيق مستقل. Apple وiCloud ووقت الشاشة وWeatherKit وApp Store علامات تجارية لشركة Apple Inc. أوقات الصلاة تقديرية؛ تحقق دائماً مع مسجدك المحلي.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>Oasis · Support · 2026-12-02</footer>
+</div>
+</body>
+</html>
